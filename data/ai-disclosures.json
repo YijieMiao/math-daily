@@ -151219,7 +151219,2665 @@
       "version_id": "2612.12721v1",
       "method": "html",
       "full_text": true
+    },
+    "2612.13728": {
+      "checked_at": "2026-12-10T19:21:33.364569+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The proof strategy and counterexample were produced by OpenAI’s GPT-5.6 Sol Ultra through Codex in response to prompts from the author.",
+      "location": "S7.p1.1",
+      "roles": [
+        "research",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13728v1",
+      "version_id": "2612.13728v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13751": {
+      "checked_at": "2026-12-10T19:21:33.680129+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13751v1",
+      "version_id": "2612.13751v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13767": {
+      "checked_at": "2026-12-10T19:21:36.737968+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "This work was carried out with substantial assistance from large language models (Claude Opus 5.5, Anthropic), used in an agentic setting with the ability …",
+      "location": "S1.SS0.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13767v1",
+      "version_id": "2612.13767v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13776": {
+      "checked_at": "2026-12-10T19:21:39.794833+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "No generative AI or AI-assisted technologies were used in the writing of this work.",
+      "location": "Ax3.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13776v1",
+      "version_id": "2612.13776v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13778": {
+      "checked_at": "2026-12-10T19:21:43.037589+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Acknowledgments: Google’s Gemini was used as an assistive tool for English translation, LaTeX typesetting, and iterative refinement of the exposition.",
+      "location": "Ax1.I1.i1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13778v1",
+      "version_id": "2612.13778v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13781": {
+      "checked_at": "2026-12-10T19:21:45.998128+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors acknowledge the use of ChatGPT 6.2 Astra to develop the main mathematical argument and of ChatGPT 6.2 Sol for language and stylistic …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13781v1",
+      "version_id": "2612.13781v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13782": {
+      "checked_at": "2026-12-10T19:21:49.213103+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors acknowledge the use of ChatGPT 6.2 Astra to develop the main mathematical argument and of ChatGPT 6.2 Sol for language and stylistic …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13782v1",
+      "version_id": "2612.13782v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13791": {
+      "checked_at": "2026-12-10T19:21:52.245494+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13791v1",
+      "version_id": "2612.13791v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13792": {
+      "checked_at": "2026-12-10T19:21:55.329259+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… technologies During the preparation of this work, the authors used ChatGPT Sol & Astra versions 6–6.2 to im- prove language, assist with code editing, …",
+      "location": "19",
+      "roles": [
+        "research",
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/pdf/2612.13792v1",
+      "version_id": "2612.13792v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 75
+    },
+    "2612.13796": {
+      "checked_at": "2026-12-10T19:22:01.957665+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "A generative AI assistant was used only on the final written version, to proofread the manuscript.",
+      "location": "p3.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13796v1",
+      "version_id": "2612.13796v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13807": {
+      "checked_at": "2026-12-10T19:22:04.670812+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… the author, with the assistance of tools for editing (Claude).",
+      "location": "Sx1.p4.1",
+      "source_url": "https://arxiv.org/html/2612.13807v1",
+      "version_id": "2612.13807v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13811": {
+      "checked_at": "2026-12-10T19:22:08.028637+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The AI tool ChatGPT (OpenAI) was used in the preparation of this manuscript.",
+      "location": "Sx1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.13811v1",
+      "version_id": "2612.13811v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13813": {
+      "checked_at": "2026-12-10T19:22:10.903907+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13813v1",
+      "version_id": "2612.13813v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13819": {
+      "checked_at": "2026-12-10T19:22:14.046894+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "The results of this paper were developed in interaction with ChatGPT (OpenAI) and Claude (Anthropic), after the first named author had obtained a proof …",
+      "location": "S3.SSx2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13819v1",
+      "version_id": "2612.13819v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13851": {
+      "checked_at": "2026-12-10T19:22:16.930910+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used OpenAI’s ChatGPT to assist with numerical simulations, check derivations, and polish the text.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13851v1",
+      "version_id": "2612.13851v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13854": {
+      "checked_at": "2026-12-10T19:22:20.116880+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "OpenAI’s ChatGPT (GPT-5.6) provided us with references to the papers [30, 3, 27, 31] and specifically pointed us to [29, Theorem 7.6] and [30, …",
+      "location": "S7.SSx2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13854v1",
+      "version_id": "2612.13854v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13856": {
+      "checked_at": "2026-12-10T19:22:23.507574+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13856v1",
+      "version_id": "2612.13856v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13868": {
+      "checked_at": "2026-12-10T19:22:26.625503+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "Besides using the freely available version of ChatGPT (developed by OpenAI) to assist with the literature search, as well as minor stylistic improvements regarding …",
+      "location": "Sx1.SSx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13868v1",
+      "version_id": "2612.13868v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13869": {
+      "checked_at": "2026-12-10T19:22:29.895172+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13869v1",
+      "version_id": "2612.13869v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13872": {
+      "checked_at": "2026-12-10T19:22:32.549661+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "AI systems (models in the Claude, Gemini, and GPT series) were used extensively throughout the project to explore ideas, probe for gaps and counterexamples, …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13872v1",
+      "version_id": "2612.13872v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13882": {
+      "checked_at": "2026-12-10T19:22:35.808789+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… work was prepared with the assistance of the AI tool Claude Opus 5.5 (Anthropic), which helped with the literature search, the derivations and computations, …",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13882v1",
+      "version_id": "2612.13882v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13891": {
+      "checked_at": "2026-12-10T19:22:38.672000+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "We used ChatGPT to proofread this article and for literature search as well as for some concrete calculation.",
+      "location": "S1.SSx2.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13891v1",
+      "version_id": "2612.13891v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13896": {
+      "checked_at": "2026-12-10T19:22:41.984380+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "No AI agents or LLM’s were used in this work.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13896v1",
+      "version_id": "2612.13896v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13900": {
+      "checked_at": "2026-12-10T19:22:44.806585+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "No generative AI’s tools were used for the research and redaction of this work.",
+      "location": "Sx1.SS0.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13900v1",
+      "version_id": "2612.13900v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13904": {
+      "checked_at": "2026-12-10T19:22:48.117215+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13904v1",
+      "version_id": "2612.13904v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13906": {
+      "checked_at": "2026-12-10T19:22:51.161359+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The initial proof was generated by ChatGPT-6.2 Astra upon prompting to look for a proof of the inverse theorem for the U4​(𝐅pn)U^{4}(\\mathbf{F}_{p}^{n})-norm using entropy …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13906v1",
+      "version_id": "2612.13906v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13910": {
+      "checked_at": "2026-12-10T19:22:54.309689+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13910v1",
+      "version_id": "2612.13910v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13914": {
+      "checked_at": "2026-12-10T19:22:57.528797+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13914v1",
+      "version_id": "2612.13914v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13922": {
+      "checked_at": "2026-12-10T19:23:00.359568+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… was prepared with extensive use of AI language models (OpenAI’s ChatGPT and Anthropic’s Claude) for drafting, editing and checking computations.",
+      "location": "Sx1.SSx4.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13922v1",
+      "version_id": "2612.13922v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13935": {
+      "checked_at": "2026-12-10T19:23:03.496704+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Large language models Claude and ChatGPT were used as tools in the discovery of the result and the production of the writeup.",
+      "location": "S2.SS3.SSS0.Px1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13935v1",
+      "version_id": "2612.13935v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13936": {
+      "checked_at": "2026-12-10T19:23:06.549712+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Additionally, LLMs were used to draft, further iterate and refine the article.",
+      "location": "S1.SSx1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.13936v1",
+      "version_id": "2612.13936v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13939": {
+      "checked_at": "2026-12-10T19:23:09.640369+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13939v1",
+      "version_id": "2612.13939v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13940": {
+      "checked_at": "2026-12-10T19:23:13.175368+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13940v1",
+      "version_id": "2612.13940v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13942": {
+      "checked_at": "2026-12-10T19:23:15.926276+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13942v1",
+      "version_id": "2612.13942v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13945": {
+      "checked_at": "2026-12-10T19:23:19.061758+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… to prove the inequality in the range q∈[n,n+1]q\\in[n,n+1] using an LLM, which relied on directional moments on half-spaces.",
+      "location": "S1.p5.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.13945v1",
+      "version_id": "2612.13945v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13948": {
+      "checked_at": "2026-12-10T19:23:22.039273+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Once a first version of the manuscript was complete, a Large Language Model (LLM) was used to identify typos and errors, make stylistic improvements, …",
+      "location": "S5.SS1.p2.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.13948v1",
+      "version_id": "2612.13948v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13949": {
+      "checked_at": "2026-12-10T19:23:25.267334+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors consulted ChatGPT (OpenAI), Claude (Anthropic) and Gemini (Google) in formulating proofs and in preparing this manuscript.",
+      "location": "Sx2.SSx2.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13949v1",
+      "version_id": "2612.13949v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13950": {
+      "checked_at": "2026-12-10T19:23:28.305693+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used OpenAI’s ChatGPT to check arguments and calculations, locate references, and edit the exposition.",
+      "location": "S1.p11.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13950v1",
+      "version_id": "2612.13950v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13951": {
+      "checked_at": "2026-12-10T19:23:31.489359+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "In preparing this paper the author used the AI assistant Claude (Anthropic), through the Claude Code tool.",
+      "location": "Ax2.p1.1",
+      "roles": [
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13951v1",
+      "version_id": "2612.13951v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13952": {
+      "checked_at": "2026-12-10T19:23:34.685937+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "OpenAI Dot assisted with proof development, Lean implementation, assembly of the replay package, literature checking, and manuscript preparation.",
+      "location": "S6.SS0.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.13952v1",
+      "version_id": "2612.13952v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13956": {
+      "checked_at": "2026-12-10T19:23:37.514616+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13956v1",
+      "version_id": "2612.13956v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13958": {
+      "checked_at": "2026-12-10T19:23:40.665579+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13958v1",
+      "version_id": "2612.13958v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13960": {
+      "checked_at": "2026-12-10T19:23:43.832949+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "I used OpenAI model GPT 6.2 Astra to obtain the proof and for drafting the manuscript.",
+      "location": "S3.SS3.SSS0.Px1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13960v1",
+      "version_id": "2612.13960v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13963": {
+      "checked_at": "2026-12-10T19:23:46.924049+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13963v1",
+      "version_id": "2612.13963v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13967": {
+      "checked_at": "2026-12-10T19:23:49.955866+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13967v1",
+      "version_id": "2612.13967v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13969": {
+      "checked_at": "2026-12-10T19:23:53.085476+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13969v1",
+      "version_id": "2612.13969v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13970": {
+      "checked_at": "2026-12-10T19:23:56.310720+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Claude Opus 5.5 (Anthropic) was used to explore ways of regularizing Pinn’s sequence, by adding a term to the recurrence or by changing the …",
+      "location": "Sx1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.13970v1",
+      "version_id": "2612.13970v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13971": {
+      "checked_at": "2026-12-10T19:23:59.318766+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "Talia’s AI-generated preprint [4, Section 2] improves the upper bound to 5​p/185p/18 for p>7p>7.",
+      "location": "S1.p3.1",
+      "source_url": "https://arxiv.org/html/2612.13971v1",
+      "version_id": "2612.13971v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13976": {
+      "checked_at": "2026-12-10T19:24:02.333452+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13976v1",
+      "version_id": "2612.13976v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13977": {
+      "checked_at": "2026-12-10T19:24:05.509853+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Claude (Fable 5.2) was used to assist in drafting and checking proofs, in verifying the examples by computer, and in improving the presentation of …",
+      "location": "Sx3.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13977v1",
+      "version_id": "2612.13977v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13979": {
+      "checked_at": "2026-12-10T19:24:08.777989+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "ChatGPT (OpenAI) was used during the preparation of this manuscript for language editing, organization, bibliographic assistance, and discussion of mathematical arguments.",
+      "location": "S1.SSx5.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13979v1",
+      "version_id": "2612.13979v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13990": {
+      "checked_at": "2026-12-10T19:24:11.731348+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.13990v1",
+      "version_id": "2612.13990v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13991": {
+      "checked_at": "2026-12-10T19:24:14.709446+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "OpenAI’s ChatGPT 6.2 (Astra) and Anthropic’s Claude (Opus 5.5) were used as a research assistant during the development of this work.",
+      "location": "Sx1.SS0.SSS0.Px1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13991v1",
+      "version_id": "2612.13991v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13995": {
+      "checked_at": "2026-12-10T19:24:18.088571+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The artificial intelligence models ChatGPT and Claude were used to proofread the manuscript, including checking the arguments, which helped the authors identify and correct …",
+      "location": "S7.p6.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.13995v1",
+      "version_id": "2612.13995v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.13998": {
+      "checked_at": "2026-12-10T19:24:21.109750+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Generative artificial intelligence tools (GPT 6 Astra, and Claude Opus 5.5 and Fable 5.1) have been used in the preparation of the manuscript.",
+      "location": "A1.p13.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.13998v1",
+      "version_id": "2612.13998v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14000": {
+      "checked_at": "2026-12-10T19:24:24.266511+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14000v1",
+      "version_id": "2612.14000v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14024": {
+      "checked_at": "2026-12-10T19:24:27.276189+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14024v1",
+      "version_id": "2612.14024v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14027": {
+      "checked_at": "2026-12-10T19:24:30.417962+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "We used OpenAI’s ChatGPT (GPT-6) to audit the computer-assisted proof and review the manuscript.",
+      "location": "S6.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14027v1",
+      "version_id": "2612.14027v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14030": {
+      "checked_at": "2026-12-10T19:24:33.443799+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14030v1",
+      "version_id": "2612.14030v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14031": {
+      "checked_at": "2026-12-10T19:24:36.551622+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14031v1",
+      "version_id": "2612.14031v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14037": {
+      "checked_at": "2026-12-10T19:24:39.781339+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14037v1",
+      "version_id": "2612.14037v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14042": {
+      "checked_at": "2026-12-10T19:24:42.900154+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Large language models (Fable 5.1, Astra 6.1 and less capable models) were used extensively in the writing of the text.",
+      "location": "Ax2.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14042v1",
+      "version_id": "2612.14042v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14044": {
+      "checked_at": "2026-12-10T19:24:45.832066+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "No generative AI tools were used to obtain the results in this paper.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14044v1",
+      "version_id": "2612.14044v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14049": {
+      "checked_at": "2026-12-10T19:24:48.925790+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… preliminary notes and subsequent mathematical discussion between the authors and OpenAI’s ChatGPT.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14049v1",
+      "version_id": "2612.14049v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14051": {
+      "checked_at": "2026-12-10T19:24:51.963855+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "The Deligne-Drinfeld conjecture was recently proved by OpenAI; later, Willwacher (arXiv:2610.15592) proposed a simplification of this proof consisting in two parts, of which we …",
+      "location": "abstract1.1",
+      "source_url": "https://arxiv.org/html/2612.14051v1",
+      "version_id": "2612.14051v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14053": {
+      "checked_at": "2026-12-10T19:24:55.085143+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14053v1",
+      "version_id": "2612.14053v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14064": {
+      "checked_at": "2026-12-10T19:24:58.260005+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14064v1",
+      "version_id": "2612.14064v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14066": {
+      "checked_at": "2026-12-10T19:25:01.461773+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14066v1",
+      "version_id": "2612.14066v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14074": {
+      "checked_at": "2026-12-10T19:25:04.427639+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14074v1",
+      "version_id": "2612.14074v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14075": {
+      "checked_at": "2026-12-10T19:25:07.483792+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "OpenAI’s ChatGPT assisted with the search for the construction, the checks of finite word identities, and the preparation of the manuscript.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14075v1",
+      "version_id": "2612.14075v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14081": {
+      "checked_at": "2026-12-10T19:25:10.537385+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14081v1",
+      "version_id": "2612.14081v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14097": {
+      "checked_at": "2026-12-10T19:25:13.619559+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During the preparation of this work, the author used Claude (Anthropic) and ChatGPT (OpenAI) to restructure the initial draft, improve the readability of the …",
+      "location": "Sx3.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14097v1",
+      "version_id": "2612.14097v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14099": {
+      "checked_at": "2026-12-10T19:25:16.860404+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During the preparation of this work, the author used Claude Opus 5.5 (Anthropic) to improve the linguistic quality, grammatical accuracy, and readability of the …",
+      "location": "S1.p13.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14099v1",
+      "version_id": "2612.14099v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14112": {
+      "checked_at": "2026-12-10T19:25:20.241983+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14112v1",
+      "version_id": "2612.14112v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14116": {
+      "checked_at": "2026-12-10T19:25:23.114943+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used ChatGPT (OpenAI) to assist with literature searches, manuscript editing, and discussions of mathematical arguments.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14116v1",
+      "version_id": "2612.14116v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14120": {
+      "checked_at": "2026-12-10T19:25:26.254804+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "We used ChatGPT in developing the proof of Theorem 1.1.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14120v1",
+      "version_id": "2612.14120v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14121": {
+      "checked_at": "2026-12-10T19:25:29.260545+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14121v1",
+      "version_id": "2612.14121v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14125": {
+      "checked_at": "2026-12-10T19:25:32.276094+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14125v1",
+      "version_id": "2612.14125v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14129": {
+      "checked_at": "2026-12-10T19:25:35.398559+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14129v1",
+      "version_id": "2612.14129v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14130": {
+      "checked_at": "2026-12-10T19:25:38.461917+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author acknowledges the use of commercial Ask Alma (OpenAI GPT) in its highest of three tiers (labeled the “Alma” response mode) and free …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14130v1",
+      "version_id": "2612.14130v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14131": {
+      "checked_at": "2026-12-10T19:25:41.628787+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "I also used Claude Code Opus 5.5 to proofread my original text.",
+      "location": "Sx1.p4.1",
+      "roles": [
+        "research",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14131v1",
+      "version_id": "2612.14131v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14132": {
+      "checked_at": "2026-12-10T19:25:44.652178+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14132v1",
+      "version_id": "2612.14132v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14133": {
+      "checked_at": "2026-12-10T19:25:47.870398+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14133v1",
+      "version_id": "2612.14133v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14138": {
+      "checked_at": "2026-12-10T19:25:50.886866+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "https://chatgpt.com/share/6b189d65-90c0-83e8-b725-83db4c5dbaf9 https://chatgpt.com/share/6b0a6c5d-f874-83e8-8a07-2ef383ec5c28 https://chatgpt.com/share/6b0a6c22-40ec-83e8-970b-bb721bf3bcd1",
+      "location": "Sx1.p2.1",
+      "source_url": "https://arxiv.org/html/2612.14138v1",
+      "version_id": "2612.14138v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14140": {
+      "checked_at": "2026-12-10T19:25:53.953634+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "ChatGPT (OpenAI, GPT-6) was used to assist in converting the original slides into a coherent manuscript, refining the mathematical exposition, reviewing mathematical consistency, and …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14140v1",
+      "version_id": "2612.14140v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14141": {
+      "checked_at": "2026-12-10T19:25:57.091980+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14141v1",
+      "version_id": "2612.14141v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14142": {
+      "checked_at": "2026-12-10T19:26:00.389052+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… problems, ideas, and results were developed with the assistance of Claude and ChatGPT in final theorem phrasing, derivation elements in proofs, and drafting in …",
+      "location": "S7.p6.2",
+      "source_url": "https://arxiv.org/html/2612.14142v1",
+      "version_id": "2612.14142v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14143": {
+      "checked_at": "2026-12-10T19:26:03.330846+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/pdf/2612.14143v1",
+      "version_id": "2612.14143v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 20
+    },
+    "2612.14145": {
+      "checked_at": "2026-12-10T19:26:09.495468+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "This paper was prepared with the assistance of ChatGPT, which was used to develop and check arguments, search the literature, and draft and edit …",
+      "location": "S1.p33.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14145v1",
+      "version_id": "2612.14145v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14146": {
+      "checked_at": "2026-12-10T19:26:12.951544+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… Declaration: A first proof of Theorem 1.7 was found by ChatGPT.",
+      "location": "S1.p14.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14146v1",
+      "version_id": "2612.14146v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14155": {
+      "checked_at": "2026-12-10T19:26:15.723275+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors used ChatGPT to assist with language editing, organization, and checking intermediate arguments.",
+      "location": "S4.p19.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14155v1",
+      "version_id": "2612.14155v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14159": {
+      "checked_at": "2026-12-10T19:26:18.875292+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors used ChatGPT to assist with language editing, organization, and checking intermediate arguments.",
+      "location": "S3.SS2.p23.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14159v1",
+      "version_id": "2612.14159v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14161": {
+      "checked_at": "2026-12-10T19:26:21.936845+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14161v1",
+      "version_id": "2612.14161v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14162": {
+      "checked_at": "2026-12-10T19:26:24.939768+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/pdf/2612.14162v1",
+      "version_id": "2612.14162v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 30
+    },
+    "2612.14163": {
+      "checked_at": "2026-12-10T19:26:31.210652+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14163v1",
+      "version_id": "2612.14163v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14164": {
+      "checked_at": "2026-12-10T19:26:34.494369+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "No generative AI tools were used in the preparation of this manuscript.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14164v1",
+      "version_id": "2612.14164v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14165": {
+      "checked_at": "2026-12-10T19:26:37.469615+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "And we declare that we only use artificial intelligence, include ChatGPT and Claude, for literature search and language polishing.",
+      "location": "S4.SSx1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14165v1",
+      "version_id": "2612.14165v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14166": {
+      "checked_at": "2026-12-10T19:26:40.509173+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14166v1",
+      "version_id": "2612.14166v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14167": {
+      "checked_at": "2026-12-10T19:26:43.831544+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "An AI assistant (Claude, Anthropic) was used under the direction of Y.-J.",
+      "location": "S8.SS0.SSS0.Px1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14167v1",
+      "version_id": "2612.14167v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14170": {
+      "checked_at": "2026-12-10T19:26:46.682958+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… test our PMATIC implementation by compressing text files using three LLMs: Llama 3.1 8B Q4_K_S (4-bit quantized) (Grattafiori et al., 2024); Mistral 7B v0.1 …",
+      "location": "S5.SS1.p1.1",
+      "roles": [
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14170v1",
+      "version_id": "2612.14170v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14187": {
+      "checked_at": "2026-12-10T19:26:49.803105+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… polynomial setting, the author derived the arguments independently and used ChatGPT primarily to carry out routine calculations and work out technical details.",
+      "location": "S1.SS4.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14187v1",
+      "version_id": "2612.14187v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14189": {
+      "checked_at": "2026-12-10T19:26:52.956518+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors used ChatGPT (OpenAI) to assist with English-language editing and to review the clarity and consistency of the mathematical exposition.",
+      "location": "Sx2.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14189v1",
+      "version_id": "2612.14189v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14190": {
+      "checked_at": "2026-12-10T19:26:56.013427+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "This paper was developed in discussions between the author and OpenAI’s ChatGPT.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14190v1",
+      "version_id": "2612.14190v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14194": {
+      "checked_at": "2026-12-10T19:26:59.115541+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14194v1",
+      "version_id": "2612.14194v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14197": {
+      "checked_at": "2026-12-10T19:27:02.215112+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14197v1",
+      "version_id": "2612.14197v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14200": {
+      "checked_at": "2026-12-10T19:27:05.350649+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14200v1",
+      "version_id": "2612.14200v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14204": {
+      "checked_at": "2026-12-10T19:27:08.635620+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14204v1",
+      "version_id": "2612.14204v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14205": {
+      "checked_at": "2026-12-10T19:27:11.459901+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14205v1",
+      "version_id": "2612.14205v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14207": {
+      "checked_at": "2026-12-10T19:27:15.864538+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "The second author used Claude (Anthropic; Fable 5.1, Fable 5.2, and Opus 5.5, accessed through claude.ai between September and December 2026) in the preparation …",
+      "location": "S7.SSx2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14207v1",
+      "version_id": "2612.14207v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14210": {
+      "checked_at": "2026-12-10T19:27:17.724962+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14210v1",
+      "version_id": "2612.14210v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14211": {
+      "checked_at": "2026-12-10T19:27:20.866182+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "ChatGPT assisted in developing certain technical arguments in the proof of the main theorem.",
+      "location": "S1.SSx2.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14211v1",
+      "version_id": "2612.14211v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14225": {
+      "checked_at": "2026-12-10T19:27:24.074070+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… preparation of this manuscript, the authors used GPT-6 Astra and Gemini 4 Neon to assist in discussing proof strategies and improving exposition.",
+      "location": "S3.SS0.SSS0.Px1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14225v1",
+      "version_id": "2612.14225v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14226": {
+      "checked_at": "2026-12-10T19:27:26.943185+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14226v1",
+      "version_id": "2612.14226v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14230": {
+      "checked_at": "2026-12-10T19:27:30.158020+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14230v1",
+      "version_id": "2612.14230v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14250": {
+      "checked_at": "2026-12-10T19:27:33.250132+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14250v1",
+      "version_id": "2612.14250v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14260": {
+      "checked_at": "2026-12-10T19:27:36.589171+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "An LLM was used to produce the example given in section 9.2, based on the example produced by the authors in section 9.1.",
+      "location": "S1.SS3.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14260v1",
+      "version_id": "2612.14260v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14261": {
+      "checked_at": "2026-12-10T19:27:39.463715+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14261v1",
+      "version_id": "2612.14261v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14263": {
+      "checked_at": "2026-12-10T19:27:42.575617+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… were obtained through an extended dialogue between the author and ChatGPT 6, involving an exchange of ideas and repeated discussions and refinements of the …",
+      "location": "S3.SS3.p5.1",
+      "source_url": "https://arxiv.org/html/2612.14263v1",
+      "version_id": "2612.14263v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14264": {
+      "checked_at": "2026-12-10T19:27:45.581338+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "We also used ChatGPT in writing the manuscript.",
+      "location": "S0.SS0.SSS0.Px1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14264v1",
+      "version_id": "2612.14264v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14285": {
+      "checked_at": "2026-12-10T19:27:48.657920+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14285v1",
+      "version_id": "2612.14285v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14290": {
+      "checked_at": "2026-12-10T19:27:51.828295+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14290v1",
+      "version_id": "2612.14290v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14295": {
+      "checked_at": "2026-12-10T19:27:55.390464+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Building on these ideas, OpenAI’s ChatGPT was used to assist in developing and checking the proofs, improving the English and preparing the LaTeX source.",
+      "location": "S9.SS4.p5.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14295v1",
+      "version_id": "2612.14295v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14301": {
+      "checked_at": "2026-12-10T19:27:58.411353+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14301v1",
+      "version_id": "2612.14301v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14302": {
+      "checked_at": "2026-12-10T19:28:01.117549+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14302v1",
+      "version_id": "2612.14302v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14309": {
+      "checked_at": "2026-12-10T19:28:04.383938+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During the preparation of this manuscript, ChatGPT was used to help develop possible approaches to the proof of Theorem 4.1 and to assist in …",
+      "location": "Ax2.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14309v1",
+      "version_id": "2612.14309v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14312": {
+      "checked_at": "2026-12-10T19:28:07.767325+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used ChatGPT (OpenAI) in preparing and revising this manuscript, including checking mathematical proofs, English translation, language editing, and proofreading.",
+      "location": "S6.SSx1.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14312v1",
+      "version_id": "2612.14312v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14315": {
+      "checked_at": "2026-12-10T19:28:10.391174+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14315v1",
+      "version_id": "2612.14315v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14318": {
+      "checked_at": "2026-12-10T19:28:13.455080+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14318v1",
+      "version_id": "2612.14318v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14319": {
+      "checked_at": "2026-12-10T19:28:16.649375+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14319v1",
+      "version_id": "2612.14319v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14332": {
+      "checked_at": "2026-12-10T19:28:19.934650+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14332v1",
+      "version_id": "2612.14332v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14335": {
+      "checked_at": "2026-12-10T19:28:22.817748+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14335v1",
+      "version_id": "2612.14335v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14338": {
+      "checked_at": "2026-12-10T19:28:26.076348+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/pdf/2612.14338v1",
+      "version_id": "2612.14338v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 17
+    },
+    "2612.14341": {
+      "checked_at": "2026-12-10T19:28:32.098360+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors used ChatGPT Pro for routine calculation and assisting in some mathematical argument.",
+      "location": "S5.SS0.SSSx1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14341v1",
+      "version_id": "2612.14341v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14350": {
+      "checked_at": "2026-12-10T19:28:35.335805+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14350v1",
+      "version_id": "2612.14350v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14351": {
+      "checked_at": "2026-12-10T19:28:38.396805+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "An AI tool, ChatGPT (GPT-6, GPT-6.1, GPT-6.2), was used as a part of the authors’ regular work flow over the period of several months …",
+      "location": "Ax1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14351v1",
+      "version_id": "2612.14351v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14360": {
+      "checked_at": "2026-12-10T19:28:41.405212+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14360v1",
+      "version_id": "2612.14360v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14363": {
+      "checked_at": "2026-12-10T19:28:44.507673+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14363v1",
+      "version_id": "2612.14363v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14364": {
+      "checked_at": "2026-12-10T19:28:47.564725+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14364v1",
+      "version_id": "2612.14364v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14366": {
+      "checked_at": "2026-12-10T19:28:50.712178+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During revision, the author used OpenAI’s ChatGPT to check mathematical arguments, identify errors, and suggest corrections.",
+      "location": "S1.SSx5.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14366v1",
+      "version_id": "2612.14366v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14369": {
+      "checked_at": "2026-12-10T19:28:53.876117+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used ChatGPT to locate and check references, organize the material, and edit the prose.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14369v1",
+      "version_id": "2612.14369v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14372": {
+      "checked_at": "2026-12-10T19:28:56.863850+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/pdf/2612.14372v1",
+      "version_id": "2612.14372v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 21
+    },
+    "2612.14379": {
+      "checked_at": "2026-12-10T19:29:03.068929+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14379v1",
+      "version_id": "2612.14379v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14385": {
+      "checked_at": "2026-12-10T19:29:06.272845+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14385v1",
+      "version_id": "2612.14385v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14395": {
+      "checked_at": "2026-12-10T19:29:09.585907+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "ChatGPT-6.2 has been used in this paper, including generating ideas and performing calculations.",
+      "location": "Sx1.p2.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14395v1",
+      "version_id": "2612.14395v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14402": {
+      "checked_at": "2026-12-10T19:29:12.365202+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "The counterexample was discovered by generative AI tools.",
+      "location": "S1.SSx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14402v1",
+      "version_id": "2612.14402v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14403": {
+      "checked_at": "2026-12-10T19:29:15.446371+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During the preparation of this work, the authors used ChatGPT as an interactive discussion tool, with continuous guidance from the authors throughout the research …",
+      "location": "S1.SS4.p2.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14403v1",
+      "version_id": "2612.14403v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14416": {
+      "checked_at": "2026-12-10T19:29:18.582875+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14416v1",
+      "version_id": "2612.14416v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14418": {
+      "checked_at": "2026-12-10T19:29:21.745936+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Large language models (LLMs) were used to assist with writing, including improving phrasing, correcting grammar, and refining the manuscript’s language.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14418v1",
+      "version_id": "2612.14418v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14421": {
+      "checked_at": "2026-12-10T19:29:24.770178+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Generative AI tools were used to assist with mathematical reasoning, manuscript drafting, and language refinement.",
+      "location": "S5.p6.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14421v1",
+      "version_id": "2612.14421v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14426": {
+      "checked_at": "2026-12-10T19:29:27.896562+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "The proof was obtained using ChatGPT 6 Pro.",
+      "location": "Sx1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14426v1",
+      "version_id": "2612.14426v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14427": {
+      "checked_at": "2026-12-10T19:29:31.141543+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "OpenAI Codex and Anthropic Claude were used to develop and check proof arguments, including the bounds under contraction of product kernels, and to draft …",
+      "location": "Sx1.p2.1",
+      "roles": [
+        "research",
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14427v1",
+      "version_id": "2612.14427v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14430": {
+      "checked_at": "2026-12-10T19:29:34.167093+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14430v1",
+      "version_id": "2612.14430v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14431": {
+      "checked_at": "2026-12-10T19:29:37.268773+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "We use ChatGPT 6.1 to do the computations in the Appendix A and the editorial work of the manuscript.",
+      "location": "S1.SSx3.p1.1",
+      "roles": [
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14431v1",
+      "version_id": "2612.14431v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14432": {
+      "checked_at": "2026-12-10T19:29:40.430116+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/pdf/2612.14432v1",
+      "version_id": "2612.14432v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 29
+    },
+    "2612.14452": {
+      "checked_at": "2026-12-10T19:29:46.571368+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14452v1",
+      "version_id": "2612.14452v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14454": {
+      "checked_at": "2026-12-10T19:29:49.720210+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Generative AI tools were used as supplementary aids during the exploratory and manuscript-preparation stages, particularly in refining the presentation and examining technical details.",
+      "location": "S4.SS2.p5.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14454v1",
+      "version_id": "2612.14454v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14458": {
+      "checked_at": "2026-12-10T19:29:52.710310+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14458v1",
+      "version_id": "2612.14458v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14473": {
+      "checked_at": "2026-12-10T19:29:55.813234+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14473v1",
+      "version_id": "2612.14473v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14484": {
+      "checked_at": "2026-12-10T19:29:58.884440+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14484v1",
+      "version_id": "2612.14484v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14501": {
+      "checked_at": "2026-12-10T19:30:02.074360+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "… growth of data-intensive applications such as augmented/virtual reality and embodied artificial intelligence (AI), communication systems are transforming from conventional bit-level to semantic-level transmission [5, …",
+      "location": "S1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14501v1",
+      "version_id": "2612.14501v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14506": {
+      "checked_at": "2026-12-10T19:30:05.149226+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14506v1",
+      "version_id": "2612.14506v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14507": {
+      "checked_at": "2026-12-10T19:30:08.221170+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14507v1",
+      "version_id": "2612.14507v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14508": {
+      "checked_at": "2026-12-10T19:30:11.496577+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14508v1",
+      "version_id": "2612.14508v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14512": {
+      "checked_at": "2026-12-10T19:30:14.819639+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During the preparation of this work, the author used OpenAI’s ChatGPT and Microsoft Copilot for editorial and mathematical assistance.",
+      "location": "S6.SS5.SSS0.Px2.p1.1",
+      "roles": [
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14512v1",
+      "version_id": "2612.14512v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14515": {
+      "checked_at": "2026-12-10T19:30:17.879457+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… Theorem D and Section A are due to the authors; ChatGPT 6 Astra was used to complete the details.",
+      "location": "S1.p21.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14515v1",
+      "version_id": "2612.14515v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14521": {
+      "checked_at": "2026-12-10T19:30:20.656824+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "The model used was from the free tier of Claude, mostly during the first quarter of 2026.",
+      "location": "S6.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14521v1",
+      "version_id": "2612.14521v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14523": {
+      "checked_at": "2026-12-10T19:30:23.649984+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14523v1",
+      "version_id": "2612.14523v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14525": {
+      "checked_at": "2026-12-10T19:30:26.815751+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Acknowledgements The author used OpenAI GPT-6 to polish the mathematical English and to develop and test the verification code.",
+      "location": "10",
+      "roles": [
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/pdf/2612.14525v1",
+      "version_id": "2612.14525v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 11
+    },
+    "2612.14526": {
+      "checked_at": "2026-12-10T19:30:32.961832+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors used OpenAI tools to assist with the research and preparation of this manuscript.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14526v1",
+      "version_id": "2612.14526v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14527": {
+      "checked_at": "2026-12-10T19:30:36.151534+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14527v1",
+      "version_id": "2612.14527v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14529": {
+      "checked_at": "2026-12-10T19:30:39.202379+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Artificial intelligence tools (ChatGPT-6 Astra) were used solely for final proofreading to identify typographical errors and misprints.",
+      "location": "S5.p9.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14529v1",
+      "version_id": "2612.14529v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14530": {
+      "checked_at": "2026-12-10T19:30:42.367062+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14530v1",
+      "version_id": "2612.14530v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14536": {
+      "checked_at": "2026-12-10T19:30:45.366592+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used OpenAI GPT-6 to polish the mathematical English and to develop and test the verification programs.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14536v1",
+      "version_id": "2612.14536v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14538": {
+      "checked_at": "2026-12-10T19:30:48.428689+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14538v1",
+      "version_id": "2612.14538v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14540": {
+      "checked_at": "2026-12-10T19:30:51.705418+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/pdf/2612.14540v1",
+      "version_id": "2612.14540v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 63
+    },
+    "2612.14554": {
+      "checked_at": "2026-12-10T19:30:58.002151+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors declare that generative AI tools were used during the preparation of this manuscript.",
+      "location": "Sx2.p3.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14554v1",
+      "version_id": "2612.14554v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14555": {
+      "checked_at": "2026-12-10T19:31:00.961547+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "In Lemma 3.4, we used OpenAI’s GPT-6 Astra to carry out the calculation showing that a change in the Euler zero modes at order …",
+      "location": "Sx2.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14555v1",
+      "version_id": "2612.14555v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14571": {
+      "checked_at": "2026-12-10T19:31:04.524021+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14571v1",
+      "version_id": "2612.14571v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14573": {
+      "checked_at": "2026-12-10T19:31:07.157319+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… proofs and mathematical ideas in this paper were found by ChatGPT; a notable exception is the idea to use Kapovitch–Wilking’s result [15] and Liu’s …",
+      "location": "S1.p9.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14573v1",
+      "version_id": "2612.14573v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14574": {
+      "checked_at": "2026-12-10T19:31:10.162431+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "… of AI assistance: The authors used the AI tools (ChatGPT 6.1) to proofread the manuscript and find references relevant to the paper.",
+      "location": "A4.SS3.p5.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14574v1",
+      "version_id": "2612.14574v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14583": {
+      "checked_at": "2026-12-10T19:31:13.642855+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14583v1",
+      "version_id": "2612.14583v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14584": {
+      "checked_at": "2026-12-10T19:31:16.429628+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14584v1",
+      "version_id": "2612.14584v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14585": {
+      "checked_at": "2026-12-10T19:31:19.675576+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used ChatGPT to polish the language, check individual steps in the proofs, and identify related work in the physics literature, including [LPT18, …",
+      "location": "S1.SSx1.p1.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14585v1",
+      "version_id": "2612.14585v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14591": {
+      "checked_at": "2026-12-10T19:31:22.715115+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14591v1",
+      "version_id": "2612.14591v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14595": {
+      "checked_at": "2026-12-10T19:31:25.699419+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "Generative AI (GPT-5.6) assisted with numerical coding.",
+      "location": "Ax1.p1.1",
+      "source_url": "https://arxiv.org/html/2612.14595v1",
+      "version_id": "2612.14595v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14601": {
+      "checked_at": "2026-12-10T19:31:28.768510+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors used AI-assisted tools, including OpenAI Codex, to support mathematical exploration, code development, preparation of the Lean formalisation, and manuscript drafting and editing.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14601v1",
+      "version_id": "2612.14601v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14606": {
+      "checked_at": "2026-12-10T19:31:31.896335+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "ChatGPT was used only to assist with language polishing, figure generation, proofreading, and checking and refining mathematical derivations.",
+      "location": "S1.SS3.p7.1",
+      "roles": [
+        "research",
+        "writing"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14606v1",
+      "version_id": "2612.14606v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14614": {
+      "checked_at": "2026-12-10T19:31:35.099296+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used OpenAI’s Codex and Anthropic’s Claude for English translation, language editing, LaTeX formatting, and checking bibliographic data.",
+      "location": "S4.SSx1.p1.1",
+      "roles": [
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14614v1",
+      "version_id": "2612.14614v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14615": {
+      "checked_at": "2026-12-10T19:31:38.109615+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "We used various large language models for generating figures and to get a more comprehensive overview of the related literature.",
+      "location": "S4.SSx1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14615v1",
+      "version_id": "2612.14615v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14620": {
+      "checked_at": "2026-12-10T19:31:41.241046+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Anthropic’s Claude Opus 5 was used during the preparation of this work to review the language and the mathematical arguments.",
+      "location": "58",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/pdf/2612.14620v1",
+      "version_id": "2612.14620v1",
+      "method": "pdf",
+      "full_text": true,
+      "pages": 60
+    },
+    "2612.14622": {
+      "checked_at": "2026-12-10T19:31:47.672569+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "ChatGPT 6.2 Astra assisted with developing and checking the arguments, locating references, and editing the manuscript.",
+      "location": "S7.p4.1",
+      "source_url": "https://arxiv.org/html/2612.14622v1",
+      "version_id": "2612.14622v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14629": {
+      "checked_at": "2026-12-10T19:31:50.486199+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used OpenAI Codex to assist in developing and checking parts of the mathematical arguments and in editing the manuscript.",
+      "location": "Sx2.p3.1",
+      "roles": [
+        "research",
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14629v1",
+      "version_id": "2612.14629v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14639": {
+      "checked_at": "2026-12-10T19:31:53.655920+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "candidate",
+      "excerpt": "Use of generative AI.",
+      "location": "Sx1.p3.1",
+      "source_url": "https://arxiv.org/html/2612.14639v1",
+      "version_id": "2612.14639v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14642": {
+      "checked_at": "2026-12-10T19:31:56.804594+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "Large language model (LLM) assistance was used during the preparation of this work for mathematical exploration, iterative refinement of the arguments, writing and executing …",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "research",
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14642v1",
+      "version_id": "2612.14642v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14647": {
+      "checked_at": "2026-12-10T19:31:59.822508+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "not_found",
+      "excerpt": "",
+      "location": "",
+      "source_url": "https://arxiv.org/html/2612.14647v1",
+      "version_id": "2612.14647v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14648": {
+      "checked_at": "2026-12-10T19:32:03.468879+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "During the preparation of this manuscript, the author used OpenAI Codex for discussing mathematical arguments, checking proofs, and editing the exposition.",
+      "location": "S6.SS0.SSS0.Px1.p5.1",
+      "roles": [
+        "research",
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14648v1",
+      "version_id": "2612.14648v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14661": {
+      "checked_at": "2026-12-10T19:32:06.010986+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The authors acknowledge the use of Claude Opus 5.5 for proofreading and correcting our initial arguments.",
+      "location": "S1.SSx2.p1.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14661v1",
+      "version_id": "2612.14661v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14664": {
+      "checked_at": "2026-12-10T19:32:09.193591+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "ChatGPT and Kimi were used to assist with exposition, refine certain arguments, and check steps in the proofs.",
+      "location": "S6.SS3.p6.1",
+      "roles": [
+        "research"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14664v1",
+      "version_id": "2612.14664v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14670": {
+      "checked_at": "2026-12-10T19:32:12.231516+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "The author used AI-assisted tools, principally ChatGPT, for brainstorming, literature searches, manuscript editing, and computational assistance.",
+      "location": "Sx1.p1.1",
+      "roles": [
+        "writing",
+        "code"
+      ],
+      "source_url": "https://arxiv.org/html/2612.14670v1",
+      "version_id": "2612.14670v1",
+      "method": "html",
+      "full_text": true
+    },
+    "2612.14671": {
+      "checked_at": "2026-12-10T19:32:15.351214+00:00",
+      "rule_version": 1,
+      "announcement_date": "2026-12-10",
+      "status": "explicit",
+      "excerpt": "ChatGPT (OpenAI) was used for language refinement and consistency checks.",
+      "location": "Sx1.p1.1",
+      "roles": [],
+      "source_url": "https://arxiv.org/html/2612.14671v1",
+      "version_id": "2612.14671v1",
+      "method": "html",
+      "full_text": true
     }
   },
-  "updated_at": "2026-12-09T17:54:04.152457+00:00"
+  "updated_at": "2026-12-10T19:32:18.318345+00:00"
 }
