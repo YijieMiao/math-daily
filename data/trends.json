@@ -144,7 +144,7 @@
           "new": 779,
           "revised": 559,
           "explicit": 153,
-          "checked": 552,
+          "checked": 551,
           "new_explicit": 121,
           "new_checked": 419
         },
@@ -171,7 +171,7 @@
           "new": 105,
           "revised": 51,
           "explicit": 37,
-          "checked": 150,
+          "checked": 149,
           "new_explicit": 29,
           "new_checked": 100
         },
@@ -423,7 +423,7 @@
           "new": 11,
           "revised": 10,
           "explicit": 4,
-          "checked": 15,
+          "checked": 14,
           "new_explicit": 2,
           "new_checked": 8
         },
@@ -4674,9 +4674,9 @@
           "new": 452,
           "revised": 254,
           "explicit": 130,
-          "checked": 397,
+          "checked": 396,
           "new_explicit": 130,
-          "new_checked": 397
+          "new_checked": 396
         },
         "math.AC": {
           "total": 8,
@@ -4944,9 +4944,9 @@
           "new": 8,
           "revised": 3,
           "explicit": 3,
-          "checked": 8,
+          "checked": 7,
           "new_explicit": 3,
-          "new_checked": 8
+          "new_checked": 7
         },
         "math.SP": {
           "total": 10,
@@ -8902,7 +8902,7 @@
           "new": 447,
           "revised": 318,
           "explicit": 207,
-          "checked": 599,
+          "checked": 598,
           "new_explicit": 177,
           "new_checked": 447
         },
@@ -8929,7 +8929,7 @@
           "new": 52,
           "revised": 30,
           "explicit": 24,
-          "checked": 69,
+          "checked": 68,
           "new_explicit": 22,
           "new_checked": 52
         },
@@ -9807,10 +9807,10 @@
           "total": 805,
           "new": 504,
           "revised": 301,
-          "explicit": 61,
-          "checked": 199,
-          "new_explicit": 61,
-          "new_checked": 199
+          "explicit": 60,
+          "checked": 198,
+          "new_explicit": 60,
+          "new_checked": 198
         },
         "math.AC": {
           "total": 13,
@@ -9906,10 +9906,10 @@
           "total": 49,
           "new": 36,
           "revised": 13,
-          "explicit": 11,
-          "checked": 16,
-          "new_explicit": 11,
-          "new_checked": 16
+          "explicit": 10,
+          "checked": 15,
+          "new_explicit": 10,
+          "new_checked": 15
         },
         "math.GM": {
           "total": 1,
@@ -10411,44 +10411,44 @@
           "total": 779,
           "new": 481,
           "revised": 298,
-          "explicit": 151,
-          "checked": 400,
-          "new_explicit": 151,
-          "new_checked": 400
+          "explicit": 199,
+          "checked": 595,
+          "new_explicit": 182,
+          "new_checked": 480
         },
         "math.AC": {
           "total": 11,
           "new": 8,
           "revised": 3,
-          "explicit": 4,
-          "checked": 7,
-          "new_explicit": 4,
-          "new_checked": 7
+          "explicit": 5,
+          "checked": 9,
+          "new_explicit": 5,
+          "new_checked": 8
         },
         "math.AG": {
           "total": 55,
           "new": 27,
           "revised": 28,
-          "explicit": 12,
-          "checked": 26,
+          "explicit": 15,
+          "checked": 41,
           "new_explicit": 12,
-          "new_checked": 26
+          "new_checked": 27
         },
         "math.AP": {
           "total": 108,
           "new": 61,
           "revised": 47,
-          "explicit": 25,
-          "checked": 56,
-          "new_explicit": 25,
-          "new_checked": 56
+          "explicit": 33,
+          "checked": 84,
+          "new_explicit": 29,
+          "new_checked": 61
         },
         "math.AT": {
           "total": 8,
           "new": 4,
           "revised": 4,
-          "explicit": 2,
-          "checked": 4,
+          "explicit": 3,
+          "checked": 7,
           "new_explicit": 2,
           "new_checked": 4
         },
@@ -10457,7 +10457,7 @@
           "new": 15,
           "revised": 9,
           "explicit": 5,
-          "checked": 15,
+          "checked": 18,
           "new_explicit": 5,
           "new_checked": 15
         },
@@ -10465,17 +10465,17 @@
           "total": 116,
           "new": 77,
           "revised": 39,
-          "explicit": 27,
-          "checked": 66,
-          "new_explicit": 27,
-          "new_checked": 66
+          "explicit": 34,
+          "checked": 87,
+          "new_explicit": 33,
+          "new_checked": 77
         },
         "math.CT": {
           "total": 7,
           "new": 5,
           "revised": 2,
-          "explicit": 1,
-          "checked": 5,
+          "explicit": 2,
+          "checked": 6,
           "new_explicit": 1,
           "new_checked": 5
         },
@@ -10484,7 +10484,7 @@
           "new": 15,
           "revised": 5,
           "explicit": 6,
-          "checked": 15,
+          "checked": 18,
           "new_explicit": 6,
           "new_checked": 15
         },
@@ -10492,28 +10492,28 @@
           "total": 58,
           "new": 35,
           "revised": 23,
-          "explicit": 16,
-          "checked": 32,
-          "new_explicit": 16,
-          "new_checked": 32
+          "explicit": 18,
+          "checked": 39,
+          "new_explicit": 18,
+          "new_checked": 35
         },
         "math.DS": {
           "total": 35,
           "new": 25,
           "revised": 10,
-          "explicit": 6,
-          "checked": 18,
-          "new_explicit": 6,
-          "new_checked": 18
+          "explicit": 11,
+          "checked": 28,
+          "new_explicit": 10,
+          "new_checked": 25
         },
         "math.FA": {
           "total": 41,
           "new": 28,
           "revised": 13,
-          "explicit": 9,
-          "checked": 24,
-          "new_explicit": 9,
-          "new_checked": 24
+          "explicit": 11,
+          "checked": 31,
+          "new_explicit": 11,
+          "new_checked": 28
         },
         "math.GM": {
           "total": 0,
@@ -10529,7 +10529,7 @@
           "new": 2,
           "revised": 1,
           "explicit": 1,
-          "checked": 2,
+          "checked": 3,
           "new_explicit": 1,
           "new_checked": 2
         },
@@ -10537,26 +10537,26 @@
           "total": 26,
           "new": 14,
           "revised": 12,
-          "explicit": 9,
-          "checked": 13,
-          "new_explicit": 9,
-          "new_checked": 13
+          "explicit": 10,
+          "checked": 19,
+          "new_explicit": 10,
+          "new_checked": 14
         },
         "math.GT": {
           "total": 20,
           "new": 13,
           "revised": 7,
-          "explicit": 9,
-          "checked": 12,
+          "explicit": 10,
+          "checked": 17,
           "new_explicit": 9,
-          "new_checked": 12
+          "new_checked": 13
         },
         "math.HO": {
           "total": 1,
           "new": 0,
           "revised": 1,
           "explicit": 0,
-          "checked": 0,
+          "checked": 1,
           "new_explicit": 0,
           "new_checked": 0
         },
@@ -10564,17 +10564,17 @@
           "total": 38,
           "new": 27,
           "revised": 11,
-          "explicit": 8,
-          "checked": 17,
-          "new_explicit": 8,
-          "new_checked": 17
+          "explicit": 10,
+          "checked": 33,
+          "new_explicit": 9,
+          "new_checked": 27
         },
         "math.KT": {
           "total": 6,
           "new": 4,
           "revised": 2,
           "explicit": 3,
-          "checked": 4,
+          "checked": 6,
           "new_explicit": 3,
           "new_checked": 4
         },
@@ -10583,7 +10583,7 @@
           "new": 7,
           "revised": 7,
           "explicit": 2,
-          "checked": 7,
+          "checked": 12,
           "new_explicit": 2,
           "new_checked": 7
         },
@@ -10591,80 +10591,80 @@
           "total": 25,
           "new": 17,
           "revised": 8,
-          "explicit": 6,
-          "checked": 16,
+          "explicit": 9,
+          "checked": 21,
           "new_explicit": 6,
-          "new_checked": 16
+          "new_checked": 17
         },
         "math.MP": {
           "total": 70,
           "new": 40,
           "revised": 30,
-          "explicit": 11,
-          "checked": 25,
-          "new_explicit": 11,
-          "new_checked": 25
+          "explicit": 20,
+          "checked": 48,
+          "new_explicit": 19,
+          "new_checked": 40
         },
         "math.NA": {
           "total": 35,
           "new": 22,
           "revised": 13,
-          "explicit": 6,
-          "checked": 21,
+          "explicit": 7,
+          "checked": 30,
           "new_explicit": 6,
-          "new_checked": 21
+          "new_checked": 22
         },
         "math.NT": {
           "total": 67,
           "new": 37,
           "revised": 30,
-          "explicit": 12,
-          "checked": 30,
-          "new_explicit": 12,
-          "new_checked": 30
+          "explicit": 16,
+          "checked": 49,
+          "new_explicit": 14,
+          "new_checked": 37
         },
         "math.OA": {
           "total": 17,
           "new": 13,
           "revised": 4,
-          "explicit": 5,
-          "checked": 11,
-          "new_explicit": 5,
-          "new_checked": 11
+          "explicit": 6,
+          "checked": 15,
+          "new_explicit": 6,
+          "new_checked": 13
         },
         "math.OC": {
           "total": 97,
           "new": 60,
           "revised": 37,
-          "explicit": 9,
-          "checked": 48,
-          "new_explicit": 9,
-          "new_checked": 48
+          "explicit": 13,
+          "checked": 73,
+          "new_explicit": 11,
+          "new_checked": 60
         },
         "math.PR": {
           "total": 62,
           "new": 36,
           "revised": 26,
-          "explicit": 9,
-          "checked": 29,
-          "new_explicit": 9,
-          "new_checked": 29
+          "explicit": 13,
+          "checked": 48,
+          "new_explicit": 12,
+          "new_checked": 35
         },
         "math.QA": {
           "total": 16,
           "new": 8,
           "revised": 8,
           "explicit": 3,
-          "checked": 7,
+          "checked": 12,
           "new_explicit": 3,
-          "new_checked": 7
+          "new_checked": 8
         },
         "math.RA": {
           "total": 15,
           "new": 8,
           "revised": 7,
           "explicit": 3,
-          "checked": 8,
+          "checked": 9,
           "new_explicit": 3,
           "new_checked": 8
         },
@@ -10672,8 +10672,8 @@
           "total": 20,
           "new": 12,
           "revised": 8,
-          "explicit": 4,
-          "checked": 12,
+          "explicit": 6,
+          "checked": 16,
           "new_explicit": 4,
           "new_checked": 12
         },
@@ -10681,28 +10681,28 @@
           "total": 14,
           "new": 8,
           "revised": 6,
-          "explicit": 6,
-          "checked": 7,
-          "new_explicit": 6,
-          "new_checked": 7
+          "explicit": 8,
+          "checked": 10,
+          "new_explicit": 7,
+          "new_checked": 8
         },
         "math.SP": {
           "total": 12,
           "new": 10,
           "revised": 2,
-          "explicit": 1,
-          "checked": 8,
-          "new_explicit": 1,
-          "new_checked": 8
+          "explicit": 3,
+          "checked": 12,
+          "new_explicit": 2,
+          "new_checked": 10
         },
         "math.ST": {
           "total": 32,
           "new": 15,
           "revised": 17,
-          "explicit": 2,
-          "checked": 9,
-          "new_explicit": 2,
-          "new_checked": 9
+          "explicit": 3,
+          "checked": 20,
+          "new_explicit": 3,
+          "new_checked": 15
         }
       }
     }
