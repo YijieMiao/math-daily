@@ -1,6 +1,6 @@
 {
-  "last_success": "2027-01-01T12:17:14.391329+00:00",
-  "feed_date": "2027-01-01",
-  "empty": false,
-  "result": "updated"
+  "last_success": "2027-01-02T11:10:23.450753+00:00",
+  "feed_date": "2027-01-02",
+  "empty": true,
+  "result": "no_new"
 }
